@@ -54,6 +54,7 @@ switches:
     states: [ 地, 煋 ] #火星文
 
   - name: chaifen
+    reset: 1  # 个人配置：拆分提示默认打开
     states: [ 拆分不提示, 拆分提示 ]
   - name: pin_cand
     reset: 1
